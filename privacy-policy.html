@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Privacy Policy for Smart Tasbeeh - Free dhikr counter with cloud sync, Arabic pronunciation and daily tracking.">
+    <meta name="description" content="Privacy Policy for Smart Tasbeeh: what stays on your device, what the app sends, optional cloud backup, advertising and permissions.">
     <meta name="keywords" content="smart tasbeeh, dhikr counter, tasbeeh, prayer counter, islamic app, zikir, tesbih, muslim, quran, dua">
     <meta property="og:title" content="Smart Tasbeeh - Privacy Policy">
-    <meta property="og:description" content="Free dhikr counter with cloud sync, Arabic pronunciation and daily tracking.">
+    <meta property="og:description" content="What Smart Tasbeeh stores on your device, what it sends, optional cloud backup and ads.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://sburakc.github.io/smart-tasbeeh/privacy-policy.html">
     <meta property="og:image" content="https://sburakc.github.io/smart-tasbeeh/icon-192.png">
@@ -33,6 +33,7 @@
         h1 { color: #1A4A3A; font-size: 28px; margin-bottom: 8px; }
         .subtitle { color: #888; font-size: 14px; margin-bottom: 32px; }
         h2 { color: #1A4A3A; font-size: 20px; margin-top: 28px; margin-bottom: 12px; }
+        h3 { color: #1A4A3A; font-size: 16px; margin-top: 20px; margin-bottom: 8px; }
         p, li { font-size: 15px; margin-bottom: 12px; }
         ul { padding-left: 24px; }
         .highlight {
@@ -45,64 +46,109 @@
         .highlight p { margin-bottom: 0; font-weight: 500; }
         a { color: #1A4A3A; }
         footer { text-align: center; margin-top: 40px; color: #aaa; font-size: 13px; }
+        @media (max-width: 520px) { .container { padding: 32px 20px; } }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Smart Tasbeeh &mdash; Last updated: February 24, 2026</p>
+        <p class="subtitle">Smart Tasbeeh &mdash; Last updated: November 22, 2026</p>
 
         <div class="highlight">
-            <p>Smart Tasbeeh is designed with privacy in mind. We collect minimal data, only when you choose to create an account for cloud sync.</p>
+            <p>Your counts, history and custom dhikr are stored on your device, and an account is optional. The app does send a small amount of anonymous usage data, and it uses Google AdMob to offer optional rewarded ads. This page lists exactly what leaves your device and why.</p>
         </div>
 
-        <h2>Local-Only Usage (No Account)</h2>
-        <p>If you use Smart Tasbeeh without creating an account, <strong>no data is collected whatsoever</strong>:</p>
-        <ul>
-            <li>No analytics or tracking</li>
-            <li>No cookies or device identifiers</li>
-            <li>No data sent to any server</li>
-            <li>All counting history, settings, and custom dhikr are stored locally on your device only</li>
-        </ul>
+        <h2>Who we are</h2>
+        <p>Smart Tasbeeh is an independent app. In this policy, &ldquo;we&rdquo; means the developer of Smart Tasbeeh. You can reach us at <a href="mailto:sburakc@gmail.com">sburakc@gmail.com</a>.</p>
 
-        <h2>Cloud Sync (Optional Account)</h2>
-        <p>If you choose to create an account for cloud backup, we collect:</p>
-        <ul>
-            <li><strong>Email address</strong> &mdash; Used solely for account verification via one-time passcode (OTP). We do not send marketing emails.</li>
-            <li><strong>Counting data</strong> &mdash; Your dhikr sessions, daily logs, and custom dhikr are synced to our secure cloud database so you can recover them on a new device.</li>
-        </ul>
-        <p>This data is:</p>
-        <ul>
-            <li>Encrypted in transit (HTTPS/TLS)</li>
-            <li>Stored on secure servers (Cloudflare Workers + Turso database)</li>
-            <li>Never shared with or sold to third parties</li>
-            <li>Deletable at any time via our <a href="delete-account.html">account deletion page</a></li>
-        </ul>
+        <h2>Data that stays on your device</h2>
+        <p>Your counting sessions, daily history, custom dhikr, settings and reminder time are stored in a database on your device. They leave your device only if you turn on cloud backup (see below). If you sign in, your sign-in token is stored on your device too.</p>
 
-        <h2>Authentication</h2>
-        <p>We use a passwordless system. When you sign up or log in, a 4-digit verification code is sent to your email. We do not store passwords. Authentication tokens (JWT) are stored locally on your device and expire after 90 days.</p>
+        <h2>Data the app sends, with or without an account</h2>
 
-        <h2>Advertising</h2>
-        <p>Smart Tasbeeh may show optional rewarded ads (Google AdMob) that you can voluntarily watch to support development. The AdMob SDK may collect device identifiers for ad serving. You are never required to watch ads.</p>
+        <h3>Anonymous usage statistics</h3>
+        <p>Each time the app opens, it sends a short message to our server with:</p>
+        <ul>
+            <li>the event name (&ldquo;launch&rdquo;),</li>
+            <li>the app version,</li>
+            <li>the platform (iOS or Android),</li>
+            <li>the app language.</li>
+        </ul>
+        <p>Our hosting provider, Cloudflare, adds the country, which it derives from your IP address. We do not store your IP address. These records contain no name, email, account ID, device ID or advertising ID, so we cannot link them to you.</p>
+        <p>If the History screen fails to load, the app may also send a technical diagnostic message: the error text and the number of records on the device. It never includes the names or contents of your dhikr.</p>
+        <p>We use these records to count how many people use the app, to see which versions, languages and countries are in use, and to find and fix bugs.</p>
+
+        <h3>App settings and updates</h3>
+        <p>When the app opens, it asks our server for app settings, for example whether an update is required. It also checks Expo&rsquo;s update service (EAS Update) for app updates. These requests include the platform and the app version. The Expo request also includes a random installation identifier created by Expo&rsquo;s update library. We do not use it to identify you. As with any internet request, these services can see your IP address.</p>
+
+        <h3>Advertising (Google AdMob)</h3>
+        <p>Smart Tasbeeh includes the Google Mobile Ads SDK so that you can choose to watch a rewarded ad to support the app. An ad is shown only when you tap &ldquo;Watch Ad&rdquo;. However, the SDK starts when the app opens, and the app prepares an ad in the background while the counter screen is open. So the SDK communicates with Google even if you never watch an ad.</p>
+        <p>According to Google, the SDK may collect the following for advertising, analytics and fraud prevention:</p>
+        <ul>
+            <li><strong>IP address</strong>, which may be used to estimate the general location of your device;</li>
+            <li><strong>device identifiers</strong>, such as the Android advertising ID and app set ID, or other app- or developer-scoped identifiers;</li>
+            <li><strong>app interactions</strong>, such as app launches, taps and ad views;</li>
+            <li><strong>diagnostic information</strong>, such as crash logs, app launch time and performance data.</li>
+        </ul>
+        <p>On iOS, Smart Tasbeeh does not ask for permission to track you, so the iOS advertising identifier (IDFA) is not available to the SDK. We limit ads to content suitable for general audiences.</p>
+        <p>Google handles this data under its own privacy policy: see <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. On Android, you can reset or delete your advertising ID in your device settings.</p>
+
+        <h2>Optional account and cloud backup</h2>
+        <p>If you choose to create an account to back up your dhikr, we collect:</p>
+        <ul>
+            <li><strong>Email address</strong> &mdash; used to sign you in and to restore your backup. We do not send you marketing emails.</li>
+            <li><strong>Dhikr sessions</strong> &mdash; for each session: the dhikr name, count, target, whether you reached the target, start and end time, the date and your time zone offset.</li>
+            <li><strong>Custom dhikr</strong> &mdash; the name, Arabic text, target, category and order of dhikr you added yourself.</li>
+        </ul>
+        <p>We use this data only to back up your records and to restore them on a new device.</p>
+
+        <h3>Sign-in</h3>
+        <p>Sign-in is passwordless. When you sign in, we email you a one-time verification code (6 digits; older app versions use 4 digits). The code expires after 5 minutes, and used or expired codes are deleted from our database within a day. After you sign in, a sign-in token is stored on your device. It stays valid for up to 5 years, until you log out or delete your account.</p>
+
+        <h2>Service providers</h2>
+        <p>We do not sell your personal data. We use these providers to run the app:</p>
+        <ul>
+            <li><strong>Cloudflare</strong> &mdash; runs our server (Cloudflare Workers).</li>
+            <li><strong>Turso</strong> &mdash; stores the account and backup data, and the anonymous usage statistics, in a database in the United States.</li>
+            <li><strong>Resend</strong> &mdash; sends the sign-in code emails.</li>
+            <li><strong>Expo</strong> &mdash; delivers app updates.</li>
+            <li><strong>Google (AdMob)</strong> &mdash; provides the optional rewarded ads, as described above.</li>
+        </ul>
+        <p>Your email address and backed-up dhikr are shared only with the providers that store or send them for us (Cloudflare, Turso and, for the sign-in code, Resend). Your data may be processed in the United States and in other countries where these providers operate.</p>
 
         <h2>Permissions</h2>
         <ul>
-            <li><strong>Vibration/Haptics</strong> &mdash; For tactile feedback when counting</li>
-            <li><strong>Internet</strong> &mdash; Required only for cloud sync and optional ads</li>
+            <li><strong>Notifications</strong> (optional) &mdash; only if you turn on the Daily Reminder. Reminders are scheduled on your device; the app does not use a push notification service.</li>
+            <li><strong>Display over other apps</strong> (Android, optional) &mdash; only for the Floating Tasbeeh, which lets you keep counting in a small bubble over other apps.</li>
+            <li><strong>Foreground service</strong> (Android) &mdash; keeps the Floating Tasbeeh running while it is on screen.</li>
+            <li><strong>Vibration</strong> &mdash; for haptic feedback when counting.</li>
+            <li><strong>Internet</strong> &mdash; for the usage statistics, app settings and updates, ads and cloud backup described above.</li>
         </ul>
+        <p>The app does not use your microphone, camera, contacts, photos or precise location.</p>
 
-        <h2>Data Retention</h2>
-        <p>Your synced data is retained as long as your account exists. You can delete your account and all associated data at any time through our <a href="delete-account.html">account deletion page</a>.</p>
+        <h2>Security</h2>
+        <p>All data the app sends is encrypted in transit (HTTPS/TLS). Your backup can be read only with your sign-in token.</p>
 
-        <h2>Children's Privacy</h2>
-        <p>Smart Tasbeeh is not directed at children under 13. We do not knowingly collect data from children under 13.</p>
+        <h2>Data retention and deletion</h2>
+        <ul>
+            <li><strong>Account and backup data</strong> are kept as long as your account exists. When you delete your account, we immediately delete your email address, all backed-up sessions and custom dhikr, and any sign-in codes from our database.</li>
+            <li><strong>Anonymous usage statistics</strong> contain nothing that identifies you. We keep them for statistics.</li>
+            <li><strong>Data on your device</strong> stays until you delete it in the app or uninstall the app. Deleting your cloud account does not delete the records on your phone.</li>
+        </ul>
+        <p>You can delete your account in the app (Settings &rarr; Delete Cloud Account) or on our <a href="delete-account.html">account deletion page</a>.</p>
 
-        <h2>Changes to This Policy</h2>
-        <p>If we update this privacy policy, the changes will be reflected on this page with an updated date.</p>
+        <h2>Your rights</h2>
+        <p>Depending on where you live, you may have the right to access, correct, export or delete your personal data, to object to or restrict its processing, and to complain to your data protection authority. To use these rights, email us at <a href="mailto:sburakc@gmail.com">sburakc@gmail.com</a>.</p>
+
+        <h2>Children&rsquo;s privacy</h2>
+        <p>Smart Tasbeeh is not directed at children under 13, and we do not knowingly collect personal data from children under 13. If you believe a child has created an account, contact us and we will delete it.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>If we change this policy, we will update this page and the date at the top.</p>
 
         <h2>Contact</h2>
-        <p>If you have any questions about this privacy policy:</p>
-        <p><a href="mailto:sburakc@gmail.com">sburakc@gmail.com</a></p>
+        <p>If you have any questions about this privacy policy:<br>
+        <a href="mailto:sburakc@gmail.com">sburakc@gmail.com</a></p>
 
         <footer>
             <p>Smart Tasbeeh &mdash; Made for the sake of Allah</p>
