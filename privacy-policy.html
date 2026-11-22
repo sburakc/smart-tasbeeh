@@ -103,7 +103,7 @@
         <p>We use this data only to back up your records and to restore them on a new device.</p>
 
         <h3>Sign-in</h3>
-        <p>Sign-in is passwordless. When you sign in, we email you a one-time verification code (6 digits; older app versions use 4 digits). The code expires after 5 minutes, and used or expired codes are deleted from our database within a day. After you sign in, a sign-in token is stored on your device. It stays valid for up to 5 years, until you log out or delete your account.</p>
+        <p>Sign-in is passwordless. When you sign in, we email you a one-time verification code (6 digits in the current app; 4 digits in older app versions and on our account deletion page). The code expires after 5 minutes. Codes older than a day are deleted from our database whenever a new code is requested, and all of your codes are deleted when you delete your account. After you sign in, a sign-in token is stored on your device. It stays valid for up to 5 years, until you log out or delete your account.</p>
 
         <h2>Service providers</h2>
         <p>We do not sell your personal data. We use these providers to run the app:</p>
@@ -124,10 +124,11 @@
             <li><strong>Vibration</strong> &mdash; for haptic feedback when counting.</li>
             <li><strong>Internet</strong> &mdash; for the usage statistics, app settings and updates, ads and cloud backup described above.</li>
         </ul>
+        <p>Some libraries in the Android app also declare technical permissions that you are not asked about, such as network state and the advertising ID permission used by the AdMob SDK.</p>
         <p>The app does not use your microphone, camera, contacts, photos or precise location.</p>
 
         <h2>Security</h2>
-        <p>All data the app sends is encrypted in transit (HTTPS/TLS). Your backup can be read only with your sign-in token.</p>
+        <p>All data the app sends is encrypted in transit (HTTPS/TLS). Through the app and our server, your backup is available only with your sign-in token. Only the developer has access to the database and to the list of registered email addresses.</p>
 
         <h2>Data retention and deletion</h2>
         <ul>
