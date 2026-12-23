@@ -52,7 +52,7 @@
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p class="subtitle">Smart Tasbeeh &mdash; Last updated: November 22, 2026</p>
+        <p class="subtitle">Smart Tasbeeh &mdash; Last updated: December 23, 2026</p>
 
         <div class="highlight">
             <p>Your counts, history and custom dhikr are stored on your device, and an account is optional. The app does send a small amount of anonymous usage data, and it uses Google AdMob to offer optional rewarded ads. This page lists exactly what leaves your device and why.</p>
@@ -62,21 +62,23 @@
         <p>Smart Tasbeeh is an independent app. In this policy, &ldquo;we&rdquo; means the developer of Smart Tasbeeh. You can reach us at <a href="mailto:sburakc@gmail.com">sburakc@gmail.com</a>.</p>
 
         <h2>Data that stays on your device</h2>
-        <p>Your counting sessions, daily history, custom dhikr, settings and reminder time are stored in a database on your device. They leave your device only if you turn on cloud backup (see below). If you sign in, your sign-in token is stored on your device too.</p>
+        <p>Your counting sessions, daily history, custom dhikr, long goals, settings and reminder time are stored in a database on your device. They leave your device only if you turn on cloud backup (see below). If you sign in, your sign-in token is stored on your device too.</p>
 
         <h2>Data the app sends, with or without an account</h2>
 
         <h3>Anonymous usage statistics</h3>
-        <p>Each time the app opens, it sends a short message to our server with:</p>
+        <p>The app sends a short message to our server each time it opens, when you create or finish a long goal, and when you change or reset a goal&rsquo;s count. Each message contains:</p>
         <ul>
-            <li>the event name (&ldquo;launch&rdquo;),</li>
+            <li>the event name (for example &ldquo;launch&rdquo;, &ldquo;goal created&rdquo; or &ldquo;goal completed&rdquo;),</li>
             <li>the app version,</li>
             <li>the platform (iOS or Android),</li>
             <li>the app language.</li>
         </ul>
+        <p>Once per installation, the app also reports that it was opened for the first time, that a first long goal was created and that a first long goal was finished. These three messages also contain the calendar week in which the app was installed (for example &ldquo;2027-W01&rdquo;).</p>
+        <p>These messages never include which dhikr you chose, the size of your goal, your counts or your progress.</p>
         <p>Our hosting provider, Cloudflare, adds the country, which it derives from your IP address. We do not store your IP address. These records contain no name, email, account ID, device ID or advertising ID, so we cannot link them to you.</p>
         <p>If the History screen fails to load, the app may also send a technical diagnostic message: the error text and the number of records on the device. It never includes the names or contents of your dhikr.</p>
-        <p>We use these records to count how many people use the app, to see which versions, languages and countries are in use, and to find and fix bugs.</p>
+        <p>We use these records to count how many people use the app, to see which versions, languages and countries are in use, to learn how many new users create and finish a goal, and to find and fix bugs.</p>
 
         <h3>App settings and updates</h3>
         <p>When the app opens, it asks our server for app settings, for example whether an update is required. It also checks Expo&rsquo;s update service (EAS Update) for app updates. These requests include the platform and the app version. The Expo request also includes a random installation identifier created by Expo&rsquo;s update library. We do not use it to identify you. As with any internet request, these services can see your IP address.</p>
@@ -99,6 +101,7 @@
             <li><strong>Email address</strong> &mdash; used to sign you in and to restore your backup. We do not send you marketing emails.</li>
             <li><strong>Dhikr sessions</strong> &mdash; for each session: the dhikr name, count, target, whether you reached the target, start and end time, the date and your time zone offset.</li>
             <li><strong>Custom dhikr</strong> &mdash; the name, Arabic text, target, category and order of dhikr you added yourself.</li>
+            <li><strong>Long goals</strong> &mdash; for each goal: the dhikr and its name, the total you set, any correction you made to its count, when you started it, the optional end date and when you completed it.</li>
         </ul>
         <p>We use this data only to back up your records and to restore them on a new device.</p>
 
@@ -132,7 +135,7 @@
 
         <h2>Data retention and deletion</h2>
         <ul>
-            <li><strong>Account and backup data</strong> are kept as long as your account exists. When you delete your account, we immediately delete your email address, all backed-up sessions and custom dhikr, and any sign-in codes from our database.</li>
+            <li><strong>Account and backup data</strong> are kept as long as your account exists. When you delete your account, we immediately delete your email address, all backed-up sessions, long goals and custom dhikr, and any sign-in codes from our database.</li>
             <li><strong>Anonymous usage statistics</strong> contain nothing that identifies you. We keep them for statistics.</li>
             <li><strong>Data on your device</strong> stays until you delete it in the app or uninstall the app. Deleting your cloud account does not delete the records on your phone.</li>
         </ul>
